@@ -6,4 +6,4 @@
 - 📊 Designing user-friendly interfaces for data and information.
 - 🌱 Currently learning frontend testing and SSR.
 - 💬 Ask me about frontend, UX, and turning ideas into products.
-- 📫 How to reach me: gusdk724@naver.com
+- 📫 How to reach me: gusdk7244@naver.com
